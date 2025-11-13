@@ -1,0 +1,3 @@
+﻿  FileName.cpp
+H:\УП\Project4\Project4\FileName.cpp(10,41): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+  Project4.vcxproj -> H:\УП\Project4\x64\Debug\Project4.exe

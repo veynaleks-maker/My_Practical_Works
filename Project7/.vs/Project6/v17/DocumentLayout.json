@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\\u0423\u041F\\Project6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F7DB767-220B-474D-8786-66651B423137}|Project6\\Project6.vcxproj|H:\\\u0423\u041F\\Project6\\Project6\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8F7DB767-220B-474D-8786-66651B423137}|Project6\\Project6.vcxproj|solutionrelative:Project6\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileName.cpp",
+              "DocumentMoniker": "H:\\\u0423\u041F\\Project6\\Project6\\FileName.cpp",
+              "RelativeDocumentMoniker": "Project6\\FileName.cpp",
+              "ToolTip": "H:\\\u0423\u041F\\Project6\\Project6\\FileName.cpp",
+              "RelativeToolTip": "Project6\\FileName.cpp",
+              "ViewState": "AQIAAFcAAAAAAAAAAAAAAGUAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T10:57:33.024Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
